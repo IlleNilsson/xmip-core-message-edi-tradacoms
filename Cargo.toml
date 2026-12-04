@@ -3,7 +3,7 @@ name = "xmip-core-message-edi-tradacoms"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-message-edi-tradacoms"
+repository = "https://github.com/xmip-io/xmip-core-message-edi-tradacoms"
 description = "GS1 UK TRADACOMS shape: an STX interchange as segments named by their tag, the MHD message type as the announced type. A xmip-core-message technology."
 publish.workspace = true
 
